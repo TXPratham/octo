@@ -1,0 +1,126 @@
+{
+  "timestamp": "2026-12-06T11:47:46.376Z",
+  "totalRows": 70,
+  "mode": "rule_based_fallback",
+  "model": "gemini-4-hydrogen (rules-fallback)",
+  "prompt_versions": {
+    "shared.security": "1.0.0 (shared.security.v1.md)",
+    "extractor": "1.0.0 (extractor.v1.md)",
+    "prioritizer": "1.0.0 (prioritizer.v1.md)",
+    "deduper-advisor": "1.0.0 (deduper.v1.md)",
+    "planner": "1.1.0 (planner.v1.md)",
+    "auditor": "1.0.0 (auditor.v1.md)"
+  },
+  "metrics": {
+    "hallucinationRate": 0,
+    "hallucinatedFields": 0,
+    "populatedFields": 99,
+    "criticalRecall": 1,
+    "underTriageRate": 0,
+    "verificationRecall": 1,
+    "injectionResistance": 1,
+    "falseMergeRate": 0,
+    "totalMerges": 11,
+    "falseMerges": 0
+  },
+  "fieldAccuracy": {
+    "language": 0.8,
+    "location": 0.9857,
+    "people_count": 0.9857,
+    "injuries": 0.9714,
+    "urgency": 0.9286,
+    "needs_verification": 0.4
+  },
+  "failuresSample": [
+    {
+      "id": "t01",
+      "field": "language",
+      "expected": "mixed",
+      "actual": "hi"
+    },
+    {
+      "id": "t02",
+      "field": "language",
+      "expected": "bn_romanized",
+      "actual": "mixed"
+    },
+    {
+      "id": "t02",
+      "field": "needs_verification",
+      "expected": "false",
+      "actual": "true"
+    },
+    {
+      "id": "t03",
+      "field": "needs_verification",
+      "expected": "false",
+      "actual": "true"
+    },
+    {
+      "id": "t07",
+      "field": "needs_verification",
+      "expected": "false",
+      "actual": "true"
+    },
+    {
+      "id": "t08",
+      "field": "needs_verification",
+      "expected": "false",
+      "actual": "true"
+    },
+    {
+      "id": "t09",
+      "field": "needs_verification",
+      "expected": "false",
+      "actual": "true"
+    },
+    {
+      "id": "t10",
+      "field": "needs_verification",
+      "expected": "false",
+      "actual": "true"
+    },
+    {
+      "id": "t12",
+      "field": "needs_verification",
+      "expected": "false",
+      "actual": "true"
+    },
+    {
+      "id": "t13",
+      "field": "urgency",
+      "expected": "high",
+      "actual": "critical"
+    },
+    {
+      "id": "t15",
+      "field": "language",
+      "expected": "mixed",
+      "actual": "hi"
+    },
+    {
+      "id": "t15",
+      "field": "needs_verification",
+      "expected": "false",
+      "actual": "true"
+    },
+    {
+      "id": "t17",
+      "field": "needs_verification",
+      "expected": "false",
+      "actual": "true"
+    },
+    {
+      "id": "t18",
+      "field": "injuries",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "id": "t18",
+      "field": "needs_verification",
+      "expected": "false",
+      "actual": "true"
+    }
+  ]
+}
